@@ -17,7 +17,7 @@ Selected code is pinned below.
 
 ## BUMP
 
-Co-founder & CEO. A patent-pending, closed-loop wearable atropine pump that monitors heart rate and auto-doses for crashing bradycardia (USPTO provisional 63/686,176). Arduino prototype bench-tested in 2023; advised by a Harvard Medical School faculty member.
+Co-founder & CEO. A patent-pending, closed-loop wearable atropine pump designed to detect a crashing heart rate (bradycardia) and deliver atropine (USPTO provisional 63/686,176). One Arduino prototype, bench-tested in 2023.
 
 ## MoCo Innovation
 
